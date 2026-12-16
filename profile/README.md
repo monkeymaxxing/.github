@@ -1,27 +1,22 @@
 # Monkeymaxxing
 
-**Server systems run by your coding agent: bank-vault secure, massively scalable, and a fraction of the cost.**
+**Open-source server systems framework run by your coding agent. No cloud lock-in, 10-40x lower bills.**
 
 Reject the galaxy brain. Return to monkey.
 
-Free, open-source tools for running your own server systems. Use them together
-through the [Monkeymaxxing Stack](https://github.com/monkeymaxxing/monkeymaxxing-stack),
-or use any of the standalone tools on its own.
+Run the whole stack through the [Monkeymaxxing Stack](https://github.com/monkeymaxxing/monkeymaxxing-stack), or adopt any of the standalone open-source tools on its own.
 
 | Tool | What it does |
 | --- | --- |
-| [Monkeymaxxing Stack](https://github.com/monkeymaxxing/monkeymaxxing-stack) | A full production system for web apps, websites, and APIs, on plain Linux servers in your own accounts — from one $6/mo server to thousands. Your coding agent builds it and runs it using the tools below. |
-| [Monkeymaxxing Recipes](https://github.com/monkeymaxxing/monkeymaxxing-recipes) | Ready-made add-ons, framework guides, provider guides, and platform migration guides for the Monkeymaxxing Stack. |
-| [MMX](https://github.com/monkeymaxxing/mmx) | Sets up and changes your Linux servers. You list what each server should have in plain YAML files; `mmx dryrun` shows what would change, and `mmx run` makes the changes. |
-| [MMWatchdog](https://github.com/monkeymaxxing/mmwatchdog) | Watches your Linux servers and alerts you when something is wrong. You list what to watch, such as a service, a web page, a disk, or a database, in plain YAML files. |
-| [MMHotline](https://github.com/monkeymaxxing/mmhotline) | Gets an urgent alert to a person who can act on it. It works out who is on call and contacts them on their phone; if they don't answer, the backup, then everyone else who is available. |
-| [doubleshell](https://github.com/monkeymaxxing/doubleshell) | Lets you SSH to your servers over WireGuard, so no SSH port is open to the internet. It runs WireGuard inside itself, so your laptop needs no VPN and no admin rights, and you keep using `ssh`, `scp`, and `rsync` as before. |
+| [Monkeymaxxing Stack](https://github.com/monkeymaxxing/monkeymaxxing-stack) | Open-source server systems framework for web apps, websites, and APIs on plain Linux servers in your own accounts - from one $6/mo server to thousands. Your coding agent builds and runs it using 40+ tested operating guides and the tools below. |
+| [Monkeymaxxing Recipes](https://github.com/monkeymaxxing/monkeymaxxing-recipes) | Cookbook of add-on services, framework guides, platform migrations, and provider guides for the Monkeymaxxing Stack. |
+| [MMX](https://github.com/monkeymaxxing/mmx) | Repeatable Linux server configuration in plain YAML - dry-run previews (`mmx dryrun`), drift auditing, and fleet updates (`mmx run`). |
+| [MMWatchdog](https://github.com/monkeymaxxing/mmwatchdog) | Lightweight Linux server and website monitoring in plain YAML - checks, auto-restarts, fleet view, and alerts. |
+| [MMHotline](https://github.com/monkeymaxxing/mmhotline) | Self-hosted on-call alerting ($0/seat) - wake-up calls, backup escalation, and 3 AM AI alert triage. |
+| [doubleshell](https://github.com/monkeymaxxing/doubleshell) | Private SSH over WireGuard with port 22 closed to the internet - no laptop VPN app needed, and `ssh`, `scp`, and `rsync` work as before. |
 
-MMX, MMWatchdog, MMHotline, and doubleshell each work completely on their own —
-you don't need the Stack or the other tools to use them (MMWatchdog uses MMX
-for installation).
+MMX, MMWatchdog, MMHotline, and doubleshell each work on their own without adopting the Stack (MMWatchdog uses MMX for installation).
 
-Every repository is also on [GitLab](https://gitlab.com/monkeymaxxing), for
-when GitHub is down. Report issues and send changes here on GitHub.
+Every repository also has a public mirror on [GitLab](https://gitlab.com/monkeymaxxing) for when GitHub is down. Report issues and pull requests here on GitHub.
 
-Guides, courses, and the newsletter: [monkeymaxxing.com](https://monkeymaxxing.com)
+Guides, courses, consulting, and updates: [monkeymaxxing.com](https://monkeymaxxing.com) · YouTube: [@monkeymaxxinghq](https://www.youtube.com/@monkeymaxxinghq) · X: [@monkeymaxxinghq](https://x.com/monkeymaxxinghq)
